@@ -1,40 +1,36 @@
-# Abdulrahem
+# Abdulrahem Samir
 
-**Backend and AI Engineer**
+**AI Integration Engineer**
 
-I design, test, and deploy production Python backends and language-model agents, from data modeling and API design through to cloud delivery.
+I design and build software end to end: language-model agents, Python backends, and bilingual web and mobile products.
 
-[Portfolio](https://abdulrahem.me) | [LinkedIn](linkedin.com/in/abdulrahem-sameer-184747112) | [Email](mailto:abdulrahem.me@gmail.com)
+[Portfolio](https://rahem-dev.github.io/) | [LinkedIn](https://www.linkedin.com/in/abdulrahem-samir-184747112/) | [Email](mailto:abdulrahem.me@gmail.com)
 
-## Selected work
+## Products
 
-<!-- EDIT: link each project name to its repository or live site -->
+| Product | Summary | Stack |
+|---|---|---|
+| Stride | Bilingual fitness and coaching platform connecting athletes and coaches, with an AI assistant that answers training questions in context | FastAPI, PostgreSQL, Next.js, React, TypeScript |
+| Baqi | Personal finance app for Saudi Arabia and Egypt, built around the salary cycle, with on-device parsing of bank SMS alerts | Flutter, Dart, SQLite |
+
+## Other work
 
 | Project | Summary | Stack |
 |---|---|---|
-| Real Estate AI Assistant | Agentic recommendation system that interprets buyer requirements, searches a property database, and returns the matching estate's location link, with an Unreal Engine C++ client | FastAPI, Ollama, OpenAI Agents SDK, SQLite, Unreal Engine C++ |
-| Smart Finance Tracker | Production-deployed finance platform with automatic categorization, budget tracking, and Isolation Forest anomaly detection | FastAPI, Pydantic v2, SQLite, scikit-learn, pytest, Docker, Railway |
-| Family Watch | Web platform for a luxury watch and jewelry brand, covering page transitions, the supporting backend, online payment integration, and CRM implementation | Next.js, React, TypeScript, Prisma, PostgreSQL |
-| Stride Fitness App | Fitness coaching platform for coaches and clients, with workout programming, progress tracking, and an AI assistant | FastAPI, PostgreSQL, Next.js |
+| Real estate AI assistant | Agentic recommendation system that interprets a buyer's requirements, queries the property database and returns the best match with its location | FastAPI, Ollama, SQLite, Unreal Engine C++ |
+| Family Watch | E-commerce platform and CRM for a luxury watch and jewelry brand, with online payment integration | Next.js, TypeScript, Prisma, PostgreSQL |
 
 ## Technical stack
 
-- **Backend:** Python, FastAPI, REST APIs, Pydantic, pytest
-- **Data:** PostgreSQL, SQLite, Prisma ORM
-- **AI and ML:** LLM agents (Ollama, OpenAI Agents SDK, Google GenAI), tool calling, scikit-learn, anomaly detection
-- **Front end:** Next.js, React, TypeScript, HTML and CSS
-- **Integrations:** Online payments, CRM, Cloudinary, Unreal Engine C++ HTTP clients
-- **Delivery:** Docker, Railway, Vercel, Git and GitHub
+- **AI:** LLM agents, tool calling, locally hosted models, machine learning
+- **Backend:** Python, FastAPI, PostgreSQL, Docker, pytest
+- **Product:** Next.js, React and TypeScript for web, Flutter for mobile
+- **3D:** Unreal Engine C++, Three.js, WebXR
 
 ## Education
 
-B.Sc. in Artificial Intelligence
-
-## Currently expanding into
-
-PyTorch, Three.js, WebXR, and glTF
+BSc in Artificial Intelligence, Egyptian Russian University
 
 ## Contact
 
-Open to backend engineering, AI, and immersive web opportunities worldwide, remotely or on site.
-Reach me at [YOUR-BUSINESS-EMAIL](mailto:YOUR-BUSINESS-EMAIL) or through [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE).
+Available for AI, backend and product engineering work, remotely or on site: [abdulrahem.me@gmail.com](mailto:abdulrahem.me@gmail.com)
