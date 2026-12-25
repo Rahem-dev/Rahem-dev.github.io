@@ -10,8 +10,8 @@ I design and build software end to end: language-model agents, Python backends, 
 
 | Product | Summary | Stack |
 |---|---|---|
-| Stride | Bilingual fitness and coaching platform connecting athletes and coaches, with an AI assistant that answers training questions in context | FastAPI, PostgreSQL, Next.js, React, TypeScript |
-| Baqi | Personal finance app for Saudi Arabia and Egypt, built around the salary cycle, with on-device parsing of bank SMS alerts | Flutter, Dart, SQLite |
+| Stride (in development) | Bilingual fitness and coaching platform connecting athletes and coaches, with an AI assistant that answers training questions in context | FastAPI, PostgreSQL, Next.js, React, TypeScript |
+| Baqi (in development) | Personal finance app for Saudi Arabia and Egypt, built around the salary cycle, with on-device parsing of bank SMS alerts | Flutter, Dart, SQLite |
 
 ## Other work
 

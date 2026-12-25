@@ -33,6 +33,7 @@ h2{font-size:clamp(2rem,4vw,3.1rem)}
 h3{font-size:1.35rem;line-height:1.25}
 p{text-wrap:pretty}
 .kind{color:var(--brass);margin-top:.5rem}
+.in-dev{display:block;color:var(--soft)}
 .stack{color:var(--soft);font-size:.97rem}
 .skip{position:absolute;left:1rem;top:0;transform:translateY(-120%);background:var(--ivory);color:#181818;padding:.6rem 1rem;z-index:5}
 .skip:focus{transform:translateY(1rem)}
@@ -193,7 +194,7 @@ section .wrap>h2{margin-bottom:clamp(2rem,4vw,3rem)}
   <div class="view" id="work">
   <section class="stride"><div class="wrap">
     <div class="about-it">
-      <div><h2 tabindex="-1">Stride</h2><p class="kind">My own product: a fitness and coaching platform</p></div>
+      <div><h2 tabindex="-1">Stride</h2><p class="kind">My own product: a fitness and coaching platform <span class="in-dev">In development</span></p></div>
       <div>
         <p>A bilingual platform connecting athletes and coaches, with an AI assistant that answers training questions in context. I lead product, design direction and engineering, from the FastAPI and PostgreSQL backend to the Next.js front end.</p>
         <p class="stack">Python, FastAPI, PostgreSQL, Next.js, React, TypeScript</p>
@@ -212,7 +213,7 @@ section .wrap>h2{margin-bottom:clamp(2rem,4vw,3rem)}
   <section class="baqi" id="baqi"><div class="wrap">
     <div class="txt">
       <img class="logo" src="img/baqi.webp" width="184" height="184" alt="">
-      <h2>Baqi</h2><p class="kind">Personal finance app for Saudi Arabia and Egypt</p>
+      <h2>Baqi</h2><p class="kind">Personal finance app for Saudi Arabia and Egypt <span class="in-dev">In development</span></p>
       <p class="point">Budgeting built around the salary cycle, not the calendar month.</p>
       <p>Baqi parses bank SMS alerts, categorizes each transaction and calculates a safe daily spend until the next payday. Parsing and storage run entirely on the device, so messages and spending data never leave the phone.</p>
       <p class="stack">Flutter, Dart, SQLite</p>
